@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="https://github.com/xSarumo/xSarumo/blob/main/TidyFS/header.png" alt="TidyFS Header" width="100%">
 </p>
@@ -501,7 +503,7 @@ Recommended behavior:
 2. If Ollama is not running, TidyFS starts `ollama serve`.
 3. After LLM classification finishes, TidyFS stops only the server process it started itself.
 
-Add this logic in Go inside `classifier_runner/classifier_runner.go`, because this package already decides which Python classifier to run.
+This logic is implemented in `classifier_runner/classifier_runner.go`, which already decides which Python classifier to run.
 
 ## Supported Categories
 
